@@ -15,8 +15,8 @@
 ### 🧭 About Me
 <table cellpadding="6" cellspacing="0" border="0">
 <tr><td>💼</td><td>3+ years building full stack web applications</td></tr>
-<tr><td>🎓</td><td>Technology in Internet Systems (TSI) — <strong>IFES</strong></td></tr>
-<tr><td>📚</td><td>Computer Engineering — <strong>FAESA Centro Universitário</strong></td></tr>
+<tr><td>🎓</td><td>Technology in Internet Systems (TSI) - <strong>IFES</strong></td></tr>
+<tr><td>📚</td><td>Computer Engineering - <strong>FAESA Centro Universitário</strong></td></tr>
 <tr><td>🛠️</td><td>Comfortable across Java/Spring, Angular, and PHP/Laravel stacks</td></tr>
 </table>
 
