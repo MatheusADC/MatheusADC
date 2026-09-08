@@ -40,7 +40,7 @@
 
 ### **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,php,c" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,php,cs" alt="Languages"/>
 
 <br/>
 
